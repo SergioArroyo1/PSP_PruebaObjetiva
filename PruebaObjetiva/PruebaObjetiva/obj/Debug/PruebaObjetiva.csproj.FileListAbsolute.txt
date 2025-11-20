@@ -1,0 +1,16 @@
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\bin\Debug\PruebaObjetiva.exe.config
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\bin\Debug\PruebaObjetiva.exe
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\bin\Debug\PruebaObjetiva.pdb
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.csproj.AssemblyReference.cache
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.exe
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.pdb
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.exe.config
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\bin\Debug\PruebaObjetiva.exe.config
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\bin\Debug\PruebaObjetiva.exe
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\bin\Debug\PruebaObjetiva.pdb
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.csproj.AssemblyReference.cache
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.csproj.CoreCompileInputs.cache
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.exe
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.pdb
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\PruebaObjetiva\obj\Debug\PruebaObjetiva.exe.config

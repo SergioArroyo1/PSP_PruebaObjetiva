@@ -1,0 +1,16 @@
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\bin\Debug\ProcesoHijo.exe.config
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\bin\Debug\ProcesoHijo.exe
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\bin\Debug\ProcesoHijo.pdb
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.csproj.AssemblyReference.cache
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.exe
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.pdb
+C:\Users\Usuario\OneDrive\Escritorio\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.exe.config
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\bin\Debug\ProcesoHijo.exe.config
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\bin\Debug\ProcesoHijo.exe
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\bin\Debug\ProcesoHijo.pdb
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.csproj.AssemblyReference.cache
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.exe.config
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.csproj.CoreCompileInputs.cache
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.exe
+C:\Users\CAMPUSFP\Downloads\Sergio_Gonzalez_1ªPracticaEvaluacion\Sergio_Gonzalez_1ªPracticaEvaluacion\PruebaObjetiva\ProcesoHijo\obj\Debug\ProcesoHijo.pdb

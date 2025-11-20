@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaObjetiva", "PruebaObjetiva\PruebaObjetiva.csproj", "{319C8FDB-0C17-4E1D-9264-505DA39CB74C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProcesoHijo", "ProcesoHijo\ProcesoHijo.csproj", "{BEC9385A-5894-4442-8ED4-5D502A416A40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{319C8FDB-0C17-4E1D-9264-505DA39CB74C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{319C8FDB-0C17-4E1D-9264-505DA39CB74C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{319C8FDB-0C17-4E1D-9264-505DA39CB74C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{319C8FDB-0C17-4E1D-9264-505DA39CB74C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEC9385A-5894-4442-8ED4-5D502A416A40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEC9385A-5894-4442-8ED4-5D502A416A40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEC9385A-5894-4442-8ED4-5D502A416A40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEC9385A-5894-4442-8ED4-5D502A416A40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D4B5688-E12A-4B71-B2B7-7D11FF254F13}
+	EndGlobalSection
+EndGlobal
